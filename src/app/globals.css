@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-harvest-charcoal bg-white antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-harvest-green text-white px-6 py-3 rounded-lg font-medium text-sm hover:bg-harvest-green-dark transition-colors duration-200;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border-2 border-harvest-green text-harvest-green px-6 py-3 rounded-lg font-medium text-sm hover:bg-harvest-green hover:text-white transition-all duration-200;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center gap-2 bg-harvest-gold text-white px-6 py-3 rounded-lg font-medium text-sm hover:bg-harvest-gold-dark transition-colors duration-200;
+  }
+
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-20 lg:py-28;
+  }
+
+  .section-label {
+    @apply text-harvest-gold font-semibold text-sm uppercase tracking-widest;
+  }
+
+  .section-title {
+    @apply text-3xl lg:text-4xl xl:text-5xl font-serif font-semibold text-harvest-charcoal leading-tight;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-gray-500 leading-relaxed;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300;
+  }
+
+  .gold-line {
+    @apply block w-12 h-1 bg-harvest-gold rounded-full mb-4;
+  }
+}
